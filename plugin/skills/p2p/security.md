@@ -1,11 +1,11 @@
 ---
 source_id: SECURITY_MODULE_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 triggers: "security|безопас|jailbreak|injection|уязвимост|атак|prompt injection|защит промпт|adversarial"
 depends_on: core.md
 token_estimate: ~2600
-scope: Prompt audit and security for P2P 9.0 — detection of prompt injection, adversarial inputs, jailbreak patterns, hardening. Loaded by trigger or MODULE_SECURITY=true.
+scope: Prompt audit and security for P2P 9.0.1 — detection of prompt injection, adversarial inputs, jailbreak patterns, hardening. Loaded by trigger or MODULE_SECURITY=true.
 tags: security, prompt-injection, jailbreak, adversarial, hardening, on-demand
 conflict_with_v9: none
 ---
@@ -94,7 +94,7 @@ Mandatory security elements for prompts with user-input:
 ---
 
 ### SelfCheckGPT / Zero-Resource Hallucination Detection
-**Source:** arXiv 2502.01812 (SelfCheck-Eval)  
+**Source:** arXiv 2303.08896 (SelfCheckGPT — Manakul, Liusie, Gales 2023)  
 **Core idea:** Detecting hallucination via self-verification — ask the same question multiple times, compare answers.
 
 ```

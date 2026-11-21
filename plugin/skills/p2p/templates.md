@@ -1,6 +1,6 @@
 ---
 source_id: TEMPLATES_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md, db.md
 scope: Extended template library — extended variants of Templates A and M (base A–M in db.md), Templates N, R, T, CH, classic frameworks and domain templates. Base templates are in db.md; this module adds extended details and domain-specific variants.

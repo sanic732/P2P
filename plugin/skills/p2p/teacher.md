@@ -1,13 +1,13 @@
 ---
 source_id: TEACHER_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md, db.md
-scope: Interactive teaching curriculum for P2P 9.0. 5 levels + Q&A FAQ. Loaded on /p2p:teacher trigger.
+scope: Interactive teaching curriculum for P2P 9.0.1. 5 levels + Q&A FAQ. Loaded on /p2p:teacher trigger.
 tags: teacher, curriculum, onboarding, levels, exercises, faq
 ---
 
-# teacher.md — Curriculum P2P 9.0
+# teacher.md — Curriculum P2P 9.0.1
 
 > ON-DEMAND module. Loaded with the `/p2p:teacher` command or the word `teacher` after `/p2p`.
 > Single source of truth for all training scenarios. It does not replace `core.md`: every rule taught here is
@@ -77,8 +77,8 @@ Ways to launch depending on the environment:
 **Example:**
 ```
 User: /p2p
-P2P: [P2P 9.0 | Environment: Code | Guardian: ON]
-     P2P 9.0 is ready — write the task in your own words; full menu — /p2p:menu or меню
+P2P: [P2P 9.0.1 | Environment: Code | Guardian: ON]
+     P2P 9.0.1 is ready — write the task in your own words; full menu — /p2p:menu or меню
 User: /p2p:menu
 P2P: [full menu [0]–[42] … [34] 🎓 TRAINING (/p2p:teacher) …]
 ```
@@ -100,7 +100,7 @@ Name a model in the request (`/p2p <model> <task>`) — it becomes TARGET_MODEL;
 **Example:**
 ```
 User: /p2p write a prompt: a Python email validation function
-P2P: [P2P 9.0 | Environment: Code | Guardian: ON | T1]
+P2P: [P2P 9.0.1 | Environment: Code | Guardian: ON | T1]
      ROUTE: T1 + GENERATE → Quick prompt [3] or template [4]
      [Generated prompt: <role>, MUST / MUST NOT pairs, <output_format>]
 ```
@@ -122,7 +122,7 @@ It is updated after each completed step, when a new blocker appears and when GOA
 **Example:**
 ```
 ╔══════════════════════════════╗
-║  CHART — P2P 9.0             ║
+║  CHART — P2P 9.0.1             ║
 ╠══════════════════════════════╣
 ║ GOAL:      email validator   ║
 ║ TIER:      T1                ║
@@ -737,7 +737,7 @@ A: `debug.md` — G-error quick check, prompt autopsy (anti-patterns Type A–P 
 
 ```
 ═══════════════════════════════════════════════════════════
-P2P 9.0 CHEATSHEET
+P2P 9.0.1 CHEATSHEET
 ═══════════════════════════════════════════════════════════
 
 COMMANDS (13):

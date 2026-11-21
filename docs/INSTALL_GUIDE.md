@@ -1,4 +1,4 @@
-# P2P 9.0 — Installation
+# P2P 9.0.1 — Installation
 
 A single plugin works everywhere: in web chat, in Claude Desktop, in Cowork, and in Claude Code.
 The more capable the environment, the more P2P takes advantage of it automatically:
@@ -42,10 +42,8 @@ Inspect plugin without installing: `claude --plugin-dir <unpacked folder>`.
 
 ## 3. Skill — Any Plan, Requires Code Execution
 
-1. **Settings** → **Capabilities** — enable Code execution.
-2. **Customize** → **Skills** → **+** → **Create skill** → **Upload a skill** →
-   `P2P_9_skill_claude.zip`.
-3. Launch — `/p2p` or `старт` in chat.
+The release has no separate Claude skill archive. In Claude use the plugin (sections 1 and 2);
+in a chat without the plugin use the file edition (section 4).
 
 The Skill does not have separate slash-commands or subagents: invoke commands by name — `quorum <task>`, `teacher` — or following `/p2p`.
 
@@ -53,7 +51,7 @@ The Skill does not have separate slash-commands or subagents: invoke commands by
 
 ## 4. Project or Chat Without Skill
 
-File-based version of P2P 9.0 (`P2P_9_files.zip` archive): all modules as files, attach to chat; see quick start in its `README.md`.
+File edition M of P2P 9 (archive `P2P_9.0.0-M_en.zip` in the release): all modules as files, attach them to the chat and type `/p2p <model> <task>`; the module map is in its `_index.md`.
 
 ---
 
@@ -66,7 +64,7 @@ One system prompt from all modules — the file version of P2P carries the assem
 ## Verification
 
 ```
-/p2p          → short greeting without menu, status line [P2P 9.0 | Environment: … | Guardian: …]
+/p2p          → short greeting without menu, status line [P2P 9.0.1 | Environment: … | Guardian: …]
 /p2p:menu     → menu [0]–[42] and selection dialog if supported by the environment
 /p2p:teacher  → interactive course
 ```

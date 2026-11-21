@@ -1,6 +1,6 @@
 ---
 source_id: ROUTING_MODULE_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 triggers: "routing|маршрутизация|выбор модели|какую модель|model selection|smart route|роутинг"
 depends_on: core.md, live_specs.md

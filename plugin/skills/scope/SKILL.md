@@ -4,7 +4,7 @@ description: "/p2p:scope — activate SCOPE.HELM for large multi-step tasks."
 argument-hint: "<large multi-step task>"
 metadata:
   source_id: "CMD_SCOPE_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

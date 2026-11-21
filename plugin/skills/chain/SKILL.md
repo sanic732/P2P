@@ -4,7 +4,7 @@ description: "/p2p:chain — run custom agent chain in specified order."
 argument-hint: "<task>"
 metadata:
   source_id: "CMD_CHAIN_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

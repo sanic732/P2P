@@ -1,8 +1,8 @@
 ---
 source_id: CONFIG_v9
-version: "9.0"
+version: "9.0.1"
 module_type: config
-scope: User configuration file for P2P 9.0. Copy to project root and fill in.
+scope: User configuration file for P2P 9.0.1. Copy to project root and fill in.
 tags: config, user-settings, project-card, flags, personalization
 ---
 

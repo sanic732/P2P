@@ -26,7 +26,7 @@ Full descriptions: the module files in plugin/skills/p2p/
 
 RAG (rag.md):
 * RAPTOR — Sarthi et al., Stanford NLP — arXiv:2401.18059 (2024) — code MIT (parthsarthi03/raptor)
-* LongRAG / LRGinstruction — arXiv:2410.18050 (2024)
+* LongRAG — Jiang et al. — arXiv:2406.15319 (2024)
 * Dynamic RAPTOR (adRAP) — arXiv:2410.01736 (2024)
 
 Reasoning (reasoning.md):
@@ -36,14 +36,14 @@ Reasoning (reasoning.md):
 
 Compression (compression.md):
 * LLMLingua / LLMLingua-2 — Microsoft Research — arXiv:2310.05736 / 2403.12968 (2023/2024) — code MIT (microsoft/LLMLingua)
-* Gist Tokens — Mu et al., Stanford NLP — arXiv:2304.08467 (NeurIPS 2024)
+* Gist Tokens — Mu et al., Stanford NLP — arXiv:2304.08467 (NeurIPS 2023)
 
 Security (security.md):
-* SelfCheckGPT / SelfCheck-Eval — arXiv:2502.01812 (2025)
+* SelfCheckGPT — Manakul, Liusie, Gales — arXiv:2303.08896 (2023)
 
 Optimization (optimization.md):
 * OPRO ("LLMs as Optimizers") — Yang et al., Google DeepMind — arXiv:2309.03409 (2023)
-* EvoPrompt / EvoPrompting — arXiv:2309.08532 (2023)
+* EvoPrompt — arXiv:2309.08532 (2023)
 
 Routing (routing.md):
 * Semantic Router pattern — aurelio-ai/semantic-router (MIT)

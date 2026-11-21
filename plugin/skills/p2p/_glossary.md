@@ -1,6 +1,6 @@
 ---
 source_id: GLOSSARY_v9
-version: "9.0"
+version: "9.0.1"
 module_type: meta
 scope: P2P glossary — all terms, acronyms, G-errors quick reference, agent names.
 tags: glossary, terms, definitions, g-errors-reference

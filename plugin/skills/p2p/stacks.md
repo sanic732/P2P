@@ -1,6 +1,6 @@
 ---
 source_id: STACKS_V9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: agents.md
 scope: "Stack profiles for ANON — a code prompt specialist: environment, verification, irreversible actions, pitfalls."

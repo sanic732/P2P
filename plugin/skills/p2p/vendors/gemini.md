@@ -1,6 +1,6 @@
 ---
 source_id: vendor_gemini_v9
-version: "9.0"
+version: "9.0.1"
 type: VENDOR_PROFILE
 vendor: gemini
 priority: REFERENCE

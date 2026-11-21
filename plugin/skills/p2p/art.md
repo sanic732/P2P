@@ -1,6 +1,6 @@
 ---
 source_id: ART_BANNERS_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 triggers: "арт|баннер|art|banner|смена режима|выбор режима|mode switch|pilot|sherpa|exploration"
 depends_on: core.md

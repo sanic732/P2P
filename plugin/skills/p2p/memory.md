@@ -1,6 +1,6 @@
 ---
 source_id: MEMORY_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md
 scope: Memory Bridge — CAPSULE protocol, cross-session state persistence, context compression for long sessions.
@@ -34,7 +34,7 @@ Command: `/p2p:capsule save` or `[24]`
 # CAPSULE is generated on /p2p:capsule save
 ---
 CAPSULE_V9:
-  version: "9.0"
+  version: "9.0.1"
   created_at: "2026-05-02T14:30:00"
   environment: "Code"
   

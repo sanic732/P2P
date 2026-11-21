@@ -68,7 +68,7 @@ MUST: Propose the minimal structure that fulfills the order; everything beyond â
 FILE_META
 ========================================
 id: AGENT_TECTON_v9
-version: "9.0"
+version: "9.0.1"
 type: agent
 edition: CLAUDE_NATIVE
 invariants_passed: [I1_yaml, I2_api_strings, I3_deadlines, I4_g_errors, I5_version_metadata, I6_xml_native, I7_agents_8]

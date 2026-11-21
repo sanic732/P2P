@@ -7,7 +7,7 @@
 
 # /p2p:teacher — Interactive Learning Mode
 
-**What it does:** Launches interactive learning mode for the P2P 9.0 system. Adapts to the user’s level, guides through a 5-level curriculum, answers questions about the system using `core.md` + `db.md` + `teacher.md`.
+**What it does:** Launches interactive learning mode for the P2P 9.0.1 system. Adapts to the user’s level, guides through a 5-level curriculum, answers questions about the system using `core.md` + `db.md` + `teacher.md`.
 
 ---
 
@@ -110,7 +110,7 @@
 ## Output format
 
 ```
-🎓 P2P 9.0 TEACHER MODE
+🎓 P2P 9.0.1 TEACHER MODE
 ─────────────────────────────────
 LEVEL: {N}/5 — {title}
 PROGRESS: {completed}/{total} blocks
@@ -152,7 +152,7 @@ Actions: [continue] [example] [skip] [exit]
 **Example 1 — First run:**
 ```
 User: /p2p:teacher
-P2P: 🎓 Hello! I am your guide through P2P 9.0.
+P2P: 🎓 Hello! I am your guide through P2P 9.0.1.
      What is your experience?
      1) First time
      2) Read the README

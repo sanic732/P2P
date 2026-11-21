@@ -1,6 +1,6 @@
 ---
 source_id: OPTIMIZATION_MODULE_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 triggers: "optim|оптимиз|APO|OPRO|автоматическ|улучши промпт|improve prompt|auto-tune|prompt evolution"
 depends_on: core.md

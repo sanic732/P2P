@@ -4,7 +4,7 @@ description: "/p2p:capsule — save or load session context via CAPSULE protocol
 argument-hint: "<context>"
 metadata:
   source_id: "CMD_CAPSULE_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

@@ -1,6 +1,6 @@
 ---
 source_id: skills_generator_v9
-version: "9.0"
+version: "9.0.1"
 type: ON_DEMAND
 priority: 3
 edition: CLAUDE_NATIVE

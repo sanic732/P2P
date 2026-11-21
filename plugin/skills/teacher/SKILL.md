@@ -4,7 +4,7 @@ description: "P2P course: 5 levels (Quickstart → Commands → Agents → QUORU
 argument-hint: "[level|question]"
 metadata:
   source_id: "CMD_P2P_TEACHER_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

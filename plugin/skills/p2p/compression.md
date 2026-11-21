@@ -1,6 +1,6 @@
 ---
 source_id: COMPRESSION_MODULE_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 triggers: "compress|сжат|llmlingua|gist token|токен бюджет|context window full|контекст переполнен|длинный контекст|KV-cache"
 depends_on: core.md
@@ -39,7 +39,7 @@ Apply when: context > 80% of model limit
 ---
 
 ### Gist Tokens — Semantic Compression
-**Source:** arXiv 2304.08467 (Mu et al., Stanford NLP 2024)  
+**Source:** arXiv 2304.08467 (Mu et al., Stanford NLP 2023)  
 **Essence:** Train a model to represent long instructions using a single "gist token" — a special marker. Adaptation for P2P (without fine-tuning): use CAPSULE as a gist-analog.
 
 **Application in P2P (without fine-tuning):**

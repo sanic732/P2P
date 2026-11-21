@@ -1,6 +1,6 @@
 ---
 source_id: WRITING_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on_demand
 depends_on: [db.md, contract.md, agents.md]
 tags: [writing, constraint-prompting, tone, humanization, anti-ai-detector]

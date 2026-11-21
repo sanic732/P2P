@@ -1,6 +1,6 @@
 ---
 source_id: AGENTS_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md, db.md
 scope: Full agent profiles — IRIS, TECTON, AXIOM, VECTOR, DATOS, ANON, ARCHITECTON, HELIOS. QUORUM orchestration patterns, direct invocation, sub-QUORUM compositions.

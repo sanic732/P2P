@@ -27,7 +27,7 @@ paths, addresses, keys, and passwords.
 
 **Format:**
 ```
-P2P_REPORT v1 · P2P 9.0 · <date> · env: <environment> · mode: <mode>
+P2P_REPORT v1 · P2P 9.0.1 · <date> · env: <environment> · mode: <mode>
 features: <comma-separated features>
 routes: <INTENT/Tier → route; …>
 targets: <model ids>

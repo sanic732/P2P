@@ -4,7 +4,7 @@ description: "P2P Karpathy Coding Mode — precision behavioral constraints for 
 argument-hint: "[task description | file-path + function-name]"
 metadata:
   source_id: "CMD_KARPATHY_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

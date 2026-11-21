@@ -4,7 +4,7 @@ description: "P2P QUORUM — the 8 P2P agents (architecton, axiom, datos, helios
 argument-hint: "[fast|code|security|arch] <task>"
 metadata:
   source_id: "CMD_QUORUM_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

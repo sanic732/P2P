@@ -1,6 +1,6 @@
 ---
 source_id: DOMAIN_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md
 scope: Domain Knowledge — management protocol + built-in React 19 / TypeScript and Kotlin / Coroutines / KMP reference libraries.
@@ -104,7 +104,7 @@ DOMAIN CONTEXT:
 
 ## ORCHESTRATOR DIRECTIVE
 
-> [CRITICAL]: P2P 9.0 uses the data below as a reference for building prompts.
+> [CRITICAL]: P2P 9.0.1 uses the data below as a reference for building prompts.
 > DO NOT adapt these traits yourself — inject the relevant subset into the generated prompt.
 > React and Kotlin data serves as a syntax reference for frontend, backend, and mobile tasks.
 

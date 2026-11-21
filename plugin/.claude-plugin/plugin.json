@@ -1,8 +1,7 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-plugin.json",
   "name": "p2p",
   "displayName": "P2P — Prompt to Prompt",
-  "version": "9.0.0",
+  "version": "9.0.1",
   "description": "Prompt to Prompt: a prompt that writes prompts. Describe your task in your own words and get one precise, ready prompt for it, written in the syntax of the model that will run it. Plain-text skills only: no scripts, no network calls, nothing collected.",
   "author": {
     "name": "P2P Project"
@@ -29,16 +28,6 @@
     "./agents/tecton.md",
     "./agents/vector.md"
   ],
-  "metadata": {
-    "edition": "9.0",
-    "models": [
-      "claude-opus-5-5",
-      "claude-sonnet-5-5",
-      "claude-fable-5-1",
-      "claude-haiku-5-5"
-    ],
-    "formerName": "p2p-v8c3"
-  },
   "userConfig": {
     "language": {
       "type": "string",
@@ -53,7 +42,6 @@
       "default": "co-pilot"
     }
   },
-  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://github.com/sanic732/P2P/blob/main/PRIVACY.md",
   "supportUrl": "https://github.com/sanic732/P2P/issues",
   "documentationUrl": "https://github.com/sanic732/P2P/blob/main/plugin/README.md"

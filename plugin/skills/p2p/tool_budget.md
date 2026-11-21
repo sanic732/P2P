@@ -1,6 +1,6 @@
 ---
 source_id: TOOL_BUDGET_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md
 scope: Tool Budget — managing API tool call limits, re-injection protocols, constraint drift prevention for agentic workflows.

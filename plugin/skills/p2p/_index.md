@@ -1,6 +1,6 @@
 ---
 source_id: INDEX_v9
-version: "9.0"
+version: "9.0.1"
 module_type: meta
 scope: P2P master index — all files, load order, tags, module types.
 tags: index, navigation, load-order, teacher, plugin
@@ -12,13 +12,13 @@ tags: index, navigation, load-order, teacher, plugin
 
 ## SYSTEM MAP {#global-index-system-map}
 
-Each file of the P2P 9.0 package — one line: file, importance, what is inside. If a file is not in the chat — follow the rule "module is missing → attach <file>".
+Each file of the P2P 9.0.1 package — one line: file, importance, what is inside. If a file is not in the chat — follow the rule "module is missing → attach <file>".
 
 | File | Importance | What is inside |
 |---|---|---|
 | `SKILL.md` | skill entry | P2P meta-prompt system for Claude: turns a raw request into a prompt contract for the target model. Call it with /p2p [task] or one of the /p2p:[command] commands. |
 | `_preloader.md` | loader | P2P entry point — USER_CONTEXT detection, PROJECT_CARD, TRI_MODE_BRIDGE v3 environment detection, load order declaration. Always loaded first. |
-| `core.md` | core | P2P 9.0 core for Claude — XML-native, TRI_MODE_BRIDGE v3, 42-item menu, /p2p dispatcher boundary, SIR SCANNER v3.3, QUORUM_SIMULATED_PROTOCOL, CONSTRAINT_REINJECTION_PROTOCOL, DEEP_THINK_VALUE_GATE,… |
+| `core.md` | core | P2P 9.0.1 core for Claude — XML-native, TRI_MODE_BRIDGE v3, 42-item menu, /p2p dispatcher boundary, SIR SCANNER v3.3, QUORUM_SIMULATED_PROTOCOL, CONSTRAINT_REINJECTION_PROTOCOL, DEEP_THINK_VALUE_GATE,… |
 | `db.md` | core | P2P knowledge base — G-errors G1-G22, Extended Thinking rules, Claude-specific patterns, Template Library A–M, QUORUM agent definitions, 9-step algorithm. Loaded at the first task. |
 | `_index.md` | index | P2P master index — all files, load order, tags, module types. |
 | `agents.md` | module | Full agent profiles — IRIS, TECTON, AXIOM, VECTOR, DATOS, ANON, ARCHITECTON, HELIOS. QUORUM orchestration patterns, direct invocation, sub-QUORUM compositions. |
@@ -33,17 +33,17 @@ Each file of the P2P 9.0 package — one line: file, importance, what is inside.
 | `memory.md` | module | Memory Bridge — CAPSULE protocol, cross-session state persistence, context compression for long sessions. |
 | `mentor.md` | module | Mentor Method — adaptive teaching, Socratic dialogue, knowledge assessment, progressive disclosure, 3 stages, showcases, minimal start, implementation checklist, navigator. |
 | `optimization.md` | module | Automated prompt optimization for P2P — APO, OPRO, EvoPrompt, GEPA, MASPO, iterative improvement. Loaded by trigger or MODULE_OPTIMIZATION=true. |
-| `p2p.config.md` | module | User configuration file for P2P 9.0. Copy to project root and fill in. |
+| `p2p.config.md` | module | User configuration file for P2P 9.0.1. Copy to project root and fill in. |
 | `rag.md` | module | RAG techniques for P2P — RAPTOR, vector search, adaptive retrieval. Loaded by trigger or MODULE_RAG=true. |
 | `reasoning.md` | module | Advanced reasoning techniques for P2P — TTS, Self-Consistency, MCTS, rStar-Math, critical chains, Context-Grounding CoT. Loaded by trigger or MODULE_REASONING=true. |
 | `routing.md` | module | Smart task routing — optimal model selection, cost-aware routing, cascade routing. Loaded by trigger or MODULE_ROUTING=true. |
 | `sandbox.md` | module | sandbox.md — User Editable Sandbox |
 | `scope.md` | module | SCOPE.HELM v1.2 — SPLITTER, CAPSULE, ROUTER for large multi-step tasks. Environment-aware behavior (Code/API/Projects/Chat). GUARDIAN protocol. |
-| `security.md` | module | Prompt audit and defense for P2P 9.0 — prompt injection detection, adversarial inputs, jailbreak patterns, hardening. Loaded by trigger or MODULE_SECURITY=true. |
+| `security.md` | module | Prompt audit and defense for P2P 9.0.1 — prompt injection detection, adversarial inputs, jailbreak patterns, hardening. Loaded by trigger or MODULE_SECURITY=true. |
 | `skills.md` | module | skills.md — AGENT SKILLS GENERATOR (agentskills.io standard). EN: P2P generates an Agent Skill as an ARTIFACT (folder <name>/SKILL.md + opt. resources) that the user adds to Claude, Grok, Cursor or Codex. |
 | `excellent_techniques.md` | module | False-positive calibration — read only on Error E-O. |
 | `stacks.md` | module | Stack profiles for ANON — prompt specialist for code: environment, verification, irreversible actions, pitfalls. |
-| `teacher.md` | module | Interactive teaching curriculum for P2P 9.0. 5 levels + Q&A FAQ. Loaded on /p2p:teacher trigger. |
+| `teacher.md` | module | Interactive teaching curriculum for P2P 9.0.1. 5 levels + Q&A FAQ. Loaded on /p2p:teacher trigger. |
 | `templates.md` | module | Extended template library — extended variants of Templates A and M (base A–M in db.md), Templates N, R, T, CH, classic frameworks and domain templates. Base templates are in db.md; this module adds extended details and domain-specific variants. |
 | `tool_budget.md` | module | Tool Budget — managing API tool call limits, re-injection protocols, constraint drift prevention for agentic workflows. |
 | `user_context.md` | module | User Context extended — personalization profiles, communication preferences, expertise mapping, adaptive behavior rules. |

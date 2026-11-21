@@ -1,6 +1,6 @@
 ---
 source_id: RAG_MODULE_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 triggers: "rag|raptor|retrieval|вектор|поиск по базе|document search|ретривал|векторная"
 depends_on: core.md, db.md
@@ -37,7 +37,7 @@ Step 6: Feed into context with level metadata
 ---
 
 ### LongRAG — Long-Context RAG
-**Source:** arXiv 2410.18050  
+**Source:** arXiv 2406.15319 (LongRAG — Jiang et al. 2024)  
 **Essence:** Instead of small chunks — large retrieval units (entire document or major section). Reduces noise, increases recall for long queries.
 
 **When to use:** Models with >200K context, documents with high interconnectedness.

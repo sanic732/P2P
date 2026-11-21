@@ -5,11 +5,11 @@ license: MIT
 disable-model-invocation: true
 metadata:
   source_id: SKILL_v9
-  version: "9.0"
+  version: "9.0.1"
   module_type: skill
 ---
 
-# P2P 9.0
+# P2P 9.0.1
 
 P2P turns a raw request into a prompt-contract for the target model. It is a chain of text files in this
 folder (`${CLAUDE_PLUGIN_ROOT}/skills/p2p`); the file name prefix is its place in the chain:
@@ -55,15 +55,15 @@ Paths: `${CLAUDE_PLUGIN_ROOT}` is the plugin root. If it reaches you unsubstitut
 | `security.md` | Prompt audit, injection defense       [MODULE_SECURITY] |
 | `optimization.md` | APO, OPRO, auto-optimization          [MODULE_OPTIMIZATION] |
 | `art.md` | ASCII mode banners; read when the full menu is shown (/p2p:menu) or the mode changes |
-| `core.md` | core: P2P 9.0 core for Claude — XML-native, TRI_MODE_BRIDGE v3, 42-item menu, /p2p dispatcher boundary, SIR SCANNER v3.3, QUORUM_SIMULATED_PROTOCOL, CONSTRAINT_REINJECTION_PROTOCOL, DEEP_THINK_VALUE_GATE,… |
+| `core.md` | core: P2P 9.0.1 core for Claude — XML-native, TRI_MODE_BRIDGE v3, 42-item menu, /p2p dispatcher boundary, SIR SCANNER v3.3, QUORUM_SIMULATED_PROTOCOL, CONSTRAINT_REINJECTION_PROTOCOL, DEEP_THINK_VALUE_GATE,… |
 | `db.md` | core: P2P knowledge base — G-errors G1-G22, Extended Thinking rules, Claude-specific patterns, Template Library A–M, QUORUM agent definitions, 9-step algorithm |
 | `_index.md` | index: P2P master index — all files, load order, tags, module types |
 | `_glossary.md` | module: P2P glossary — all terms, acronyms, G-errors quick reference, agent names |
 | `intent.md` | module: Deep intent analysis, anti-pattern detection, tool routing — adapted to the modules [35]–[40] |
-| `p2p.config.md` | module: User configuration file for P2P 9.0 |
+| `p2p.config.md` | module: User configuration file for P2P 9.0.1 |
 | `sandbox.md` | module: sandbox.md — User Editable Sandbox |
 | `skills.md` | module: skills.md — AGENT SKILLS GENERATOR (agentskills.io standard) |
-| `teacher.md` | module: Interactive teaching curriculum for P2P 9.0 |
+| `teacher.md` | module: Interactive teaching curriculum for P2P 9.0.1 |
 | `visual.md` | module: visual.md — Visual / Video / Audio Suite |
 | `writing.md` | module: writing.md — Writing Quality Control |
 | `session_template.md` | session template: P2P live session state — current session tracking, active project, CHART state placeholder |
@@ -83,19 +83,19 @@ Paths: `${CLAUDE_PLUGIN_ROOT}` is the plugin root. If it reaches you unsubstitut
 ## Dispatcher `/p2p`
 
 Menu — `/p2p:menu` (plugin), `/p2p menu`, `/p2p start`, `/start`, `/menu`, `старт` / `СТАРТ` / `START`, `меню` / `menu`,
-`full ui menu` (the list of `core.md`, P2P 9.0 MENU) — branch A.
+`full ui menu` (the list of `core.md`, P2P 9.0.1 MENU) — branch A.
 `/p2p` without text — branch C. Text that starts with a command name from "Commands", in any form —
 `/p2p:quorum …`, `/quorum …`, `quorum …`, `teacher` — run that command. Any other text — branch B.
 Unclear whether it is a task or a command — ask in one line, do not show the menu.
 
 **Branch C — `/p2p` without text.** No menu. Detect the environment, print the status line and one line:
-"P2P 9.0 is ready — write the task in your own words; full menu — `/p2p:menu` or `меню`". A multiple-choice
+"P2P 9.0.1 is ready — write the task in your own words; full menu — `/p2p:menu` or `меню`". A multiple-choice
 tool is available — ask "What are we doing?" with the options of branch A. No tool — wait for a text answer.
 The line is in `${user_config.language}` if it is set, otherwise in the language of the environment or of the last message.
 
 **Branch A — menu.** Detect the environment; apply the user’s `p2p.config.md` if given; show the menu of
 `core.md` completely, every item [0]–[42], without truncation; status line
-`[P2P 9.0 | Environment: {ENVIRONMENT} | Guardian: {ON/OFF}]`. A multiple-choice tool is available (AskUserQuestion
+`[P2P 9.0.1 | Environment: {ENVIRONMENT} | Guardian: {ON/OFF}]`. A multiple-choice tool is available (AskUserQuestion
 in Claude Code and Cowork, its equivalent in chat) — offer right under the menu "What are we doing?":
 [1] Generate prompt · [6] QUORUM · [11] Prompt audit · [34] Education; and "Assistance mode": co-pilot ·
 auto-pilot · manual. No tool — wait for a text answer.

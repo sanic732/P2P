@@ -1,6 +1,6 @@
 ---
 source_id: SESSION_TEMPLATE_v9
-version: "9.0"
+version: "9.0.1"
 module_type: live
 depends_on: core.md   # live_specs.md — optional, attached by the user (item [41])
 LAST_VERIFIED: 2026-10-06

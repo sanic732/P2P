@@ -3,7 +3,7 @@ name: "menu"
 description: "P2P full UI menu — every item [0]–[42], the modes and the choice window. Call it with /p2p:menu."
 metadata:
   source_id: "CMD_MENU_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

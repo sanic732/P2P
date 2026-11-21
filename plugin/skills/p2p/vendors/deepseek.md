@@ -1,13 +1,13 @@
 ---
 source_id: vendor_deepseek_v9
-version: "9.0"
+version: "9.0.1"
 type: VENDOR_PROFILE
 vendor: deepseek
 priority: REFERENCE
 compatible_with: "db.md | live_specs.md (optional, attached by the user)"
 ---
 
-// P2P 9.0 — VENDOR: DEEPSEEK — prompting profile. Specs, prices, statuses: live_specs.md
+// P2P 9.0.1 — VENDOR: DEEPSEEK — prompting profile. Specs, prices, statuses: live_specs.md
 // MODEL_REGISTRY. PRIORITY: an attached live_specs.md > this file.
 
 // §DeepSeek

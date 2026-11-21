@@ -1,6 +1,6 @@
 ---
 source_id: DB_v9
-version: "9.0"
+version: "9.0.1"
 module_type: base
 depends_on: core.md
 scope: P2P knowledge base — G-errors G1-G22, Extended Thinking rules, Claude-specific patterns, Template Library A–M, QUORUM agent definitions, 9-step algorithm. Loaded at the first task.

@@ -1,6 +1,6 @@
 ---
 source_id: EXPLORATION_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md
 scope: Exploration Mode (Cortex Patch A built-in) — divergent thinking, hypothesis generation, experimental approaches. Safe for brainstorming, not for production decisions without verification.

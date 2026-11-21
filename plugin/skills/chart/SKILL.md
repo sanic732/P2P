@@ -4,7 +4,7 @@ description: "/p2p:chart — show or update CHART task map."
 argument-hint: "[update]"
 metadata:
   source_id: "CMD_CHART_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

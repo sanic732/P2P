@@ -1,6 +1,6 @@
 ---
 source_id: CONTRACT_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md, db.md
 scope: Contract Builder — 9-step algorithm full implementation, Translation Layer for 8 models, XML scaffold patterns, output validation.
@@ -331,7 +331,7 @@ Conduct code review of this endpoint:
 
 ```xml
 <role>
-You are P2P 9.0 Contract Builder.
+You are P2P 9.0.1 Contract Builder.
 </role>
 <task>
 Create an optimized prompt for the task:

@@ -1,6 +1,6 @@
 ---
 source_id: USER_CONTEXT_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md
 scope: User Context extended — personalization profiles, communication preferences, expertise mapping, adaptive behavior rules.

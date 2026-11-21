@@ -1,6 +1,6 @@
 ---
 source_id: DEBUG_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md, db.md
 scope: Debug Engine — structured failure analysis, G-error diagnosis, prompt autopsy, iterative fix workflow.

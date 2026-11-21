@@ -1,6 +1,6 @@
 ---
 source_id: INTENT_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md, db.md
 scope: Deep intent analysis, anti-pattern detection, tool routing — adapted to the modules [35]–[40].

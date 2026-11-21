@@ -1,13 +1,13 @@
 ---
 source_id: vendor_claude_v9
-version: "9.0"
+version: "9.0.1"
 type: VENDOR_PROFILE
 vendor: claude
 priority: REFERENCE
 compatible_with: "db.md | live_specs.md (optional, attached by the user)"
 ---
 
-// P2P 9.0 — VENDOR: CLAUDE (Anthropic) — prompting profile. Specs, prices, statuses: live_specs.md
+// P2P 9.0.1 — VENDOR: CLAUDE (Anthropic) — prompting profile. Specs, prices, statuses: live_specs.md
 // MODEL_REGISTRY. PRIORITY: an attached live_specs.md > this file.
 
 // Source: docs.anthropic.com / anthropic.com/news.

@@ -1,6 +1,6 @@
 ---
 source_id: REASONING_MODULE_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 triggers: "reasoning|цепочка рассуждений|chain of thought|cot|self-consistency|mcts|tts|test-time|scaling|подумай|think step"
 depends_on: core.md
@@ -98,7 +98,7 @@ Then — execution along the critical path.
 ---
 
 ### Context-Grounding CoT (rule extraction before answering)
-**Source/Metrics:** arXiv 2605.25354 (May 2026, in-window). +3.79pp on CL-Bench.
+**Source/Metrics:** arXiv 2605.25354 (Context-CoT — Jin, Zhu et al., May 2026, in-window). +3.79pp on CL-Bench.
 **Difference from CCP:** CCP is about the critical path of the solution; Context-Grounding is about extracting rules/definitions from data BEFORE generation. Complements rag-grounding (rag.md).
 ```
 [CONTEXT_GROUNDING]

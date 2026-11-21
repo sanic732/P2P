@@ -1,6 +1,6 @@
 ---
 source_id: EXCELLENT_TECHNIQUES_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md, db.md
 scope: "False-positive calibration for legitimate professional tasks — read only after a misfire of a safety classifier (Error E-O)."

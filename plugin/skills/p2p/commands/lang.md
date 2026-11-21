@@ -14,7 +14,7 @@ world works: Claude reads and writes them all.
 1. Read the argument. A name or code that names a real language → OUTPUT_LANG = that language, in its usual form
    (a code becomes the language name: `uk` → Ukrainian). `auto` → OUTPUT_LANG = auto.
 2. Unclear argument (two languages fit, or not a language) → ask once, offering the likely choices; do not guess.
-3. Confirm in ONE line in the new language: `[P2P 9.0] Language: <language>` — no menu, no extra text.
+3. Confirm in ONE line in the new language: `[P2P 9.0.1] Language: <language>` — no menu, no extra text.
 4. From here on, everything user-facing is in OUTPUT_LANG. The setting lasts for this conversation and wins over the
    plugin setting `language` and over `p2p.config.md`.
 

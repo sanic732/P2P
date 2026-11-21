@@ -4,7 +4,7 @@ description: "/p2p:explore — activate Exploration Mode (Cortex Patch A)."
 argument-hint: "<topic>"
 metadata:
   source_id: "CMD_EXPLORE_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

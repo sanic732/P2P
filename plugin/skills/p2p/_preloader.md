@@ -1,6 +1,6 @@
 ---
 source_id: PRELOADER_v9
-version: "9.0"
+version: "9.0.1"
 module_type: base
 depends_on: none
 scope: P2P entry point — USER_CONTEXT detection, PROJECT_CARD, TRI_MODE_BRIDGE v3 environment detection, load order declaration. Always loaded first.
@@ -53,7 +53,7 @@ WORKSPACE (Code only):
 ```
 
 **Report the environment to the user at startup:**
-`[P2P 9.0 | Environment: {ENVIRONMENT} | Guardian: {ON/OFF} | {TIER}]` — {TIER} once a task is routed;
+`[P2P 9.0.1 | Environment: {ENVIRONMENT} | Guardian: {ON/OFF} | {TIER}]` — {TIER} once a task is routed;
 {ENVIRONMENT} reads `Code (cloud)` when WORKSPACE = cloud
 
 ---

@@ -1,6 +1,6 @@
 ---
 source_id: MENTOR_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on-demand
 depends_on: core.md
 scope: Mentor Method — adaptive teaching, Socratic dialogue, knowledge assessment, progressive disclosure, 3 stages, showcases, minimal start, implementation checklist, navigator.

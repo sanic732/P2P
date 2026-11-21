@@ -1,6 +1,6 @@
 ---
 source_id: VISUAL_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on_demand
 depends_on: [db.md, templates.md]
 tags: [visual, image, video, audio, multimodal, creative-suite]

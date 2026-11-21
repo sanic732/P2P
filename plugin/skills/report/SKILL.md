@@ -3,7 +3,7 @@ name: "report"
 description: "P2P REPORT — an anonymised report for the author of P2P: which features ran, routes, target models, where P2P went wrong, your rating. Shown to you in full; you send it yourself. Call it with /p2p:report."
 metadata:
   source_id: "CMD_REPORT_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---

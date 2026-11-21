@@ -1,6 +1,6 @@
 ---
 source_id: SANDBOX_v9
-version: "9.0"
+version: "9.0.1"
 module_type: on_demand
 depends_on: [_preloader.md, user_context.md]
 tags: [sandbox, user-overrides, session-config, quick-rules]

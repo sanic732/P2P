@@ -3,7 +3,7 @@ name: "lang"
 description: "P2P LANG — set the language P2P talks to you in: any language of the world by name or code (español, Deutsch, uk, 日本語), or auto. Call it with /p2p:lang [language|auto]."
 metadata:
   source_id: "CMD_LANG_V9"
-  version: "9.0"
+  version: "9.0.1"
   module_type: "command"
 disable-model-invocation: true
 ---
